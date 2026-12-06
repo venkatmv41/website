@@ -26,11 +26,18 @@
     Header always unset X-Powered-By
 </IfModule>
 
-# Force HTTPS
+# Force HTTPS and retire old template URLs
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteCond %{HTTPS} off
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    RewriteRule ^pages/about/(organization|team|mission|vision|governance|locations)\.html$ /pages/about.html [R=301,L]
+    RewriteRule ^pages/focus-areas/ /pages/focus-area.html [R=301,L]
+    RewriteRule ^pages/impact/ /pages/about.html [R=301,L]
+    RewriteRule ^pages/get-involved/ /pages/contact.html [R=301,L]
+    RewriteRule ^pages/resources/.+ /pages/resources.html [R=301,L]
+    RewriteRule ^pages/projects/.+ /pages/projects.html [R=301,L]
 </IfModule>
 
 # Prevent access to sensitive files
