@@ -11,6 +11,7 @@ Static website for [crds.org.in](https://crds.org.in). Plain HTML, CSS, and Java
 - `pages/resources.html` — Resources (pending documented reports & publications)
 - `pages/news-events.html` — News & Events (pending upcoming announcements)
 - `pages/contact.html` — Contact (office address, phone, email, partnership/volunteer inquiries)
+- `pages/donate.html` — Donate Now (bank transfer and Section 80G tax exemption details)
 - `security-policy.html` — Security Policy
 
 Open `index.html` in a browser, or serve the folder with any static file server.

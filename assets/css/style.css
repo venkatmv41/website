@@ -249,7 +249,8 @@ a {
     cursor: pointer;
 }
 
-.nav-link.donate-btn:hover {
+.nav-link.donate-btn:hover,
+.nav-link.donate-btn.active {
     background-color: var(--primary-dark);
     color: var(--white);
 }
@@ -597,6 +598,82 @@ a {
 .empty-note-card p {
     font-size: 1.025rem;
     margin-bottom: 1.25rem;
+}
+
+/* Donate Page */
+.donate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.donate-card {
+    background-color: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-xl);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.donate-card h2 {
+    margin-bottom: 0.6rem;
+}
+
+.donate-intro {
+    font-size: 0.96rem;
+    color: var(--gray-600);
+    margin-bottom: 1.25rem;
+}
+
+.bank-details-list {
+    display: grid;
+    gap: 0.9rem;
+}
+
+.bank-detail-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.bank-detail-row:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.bank-detail-row dt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--gray-600);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.bank-detail-row dd {
+    font-size: 1.025rem;
+    font-weight: 500;
+    color: var(--gray-900);
+    min-height: 1.65rem;
+}
+
+.detail-blank:empty::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1.35rem;
+    border-bottom: 1px dashed var(--gray-300);
+}
+
+.tax-note-box {
+    margin-top: 1.25rem;
+    padding: 1rem 1.15rem;
+    background-color: var(--primary-tint);
+    border-left: 4px solid var(--primary-color);
+    border-radius: var(--radius-md);
+    font-size: 0.94rem;
+    color: var(--gray-800);
 }
 
 /* Footer */
