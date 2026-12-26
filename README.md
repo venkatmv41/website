@@ -16,6 +16,10 @@ Static website for [crds.org.in](https://crds.org.in). Plain HTML, CSS, and Java
 
 Open `index.html` in a browser, or serve the folder with any static file server.
 
+## Shared Footer
+
+Edit `assets/js/footer.js` (`FOOTER_CONFIG`) once to update the footer contact details, copyright, or links across all pages.
+
 `_admin_disabled/` is an unused legacy editor. It is not linked from the public pages.
 
 Do not add impact numbers, partners, testimonials, or project descriptions unless they are documented by the organisation.
